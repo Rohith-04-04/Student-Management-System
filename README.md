@@ -8,9 +8,6 @@ Web services are exposed as APIs under the **students** resource in this project
 More information on the exposed web services with example test cases can be found in the below API documentation.
 - [**Students API documentation**](https://documenter.getpostman.com/view/25306703/2s93JtQPYm)
 
-See the **React JS** front end of the project from [here.](https://github.com/PubuduJ/student-management-system-front-end)<br>
-See the **React** with **TypeScript** front end of the project from [here.](https://github.com/PubuduJ/student-management-system-front-end-ts)
-
 #### Highlighted features of the application,
 - Students are registered to the system by their NIC number.
 - A system administrator can enter, amend, remove, and retrieve student information.
@@ -75,6 +72,3 @@ This project was carried out under the guidance of the [IJSE](https://www.ijse.l
 ## Version
 v1.0.2
 
-## License
-Copyright &copy; 2023 [Pubudu Janith](https://www.linkedin.com/in/pubudujanith94/). All Rights Reserved.<br>
-This project is licensed under the [MIT license](LICENSE.txt).
